@@ -121,7 +121,9 @@ In this repository you will find:
 The game can be downloaded through the following Google Drive link:
 
 **Download link:**  
-[Google Drive - Download game](https://drive.google.com/drive/folders/1_OmuSkJJAVXcxN1C-1_z-NLXfmiG5yce?usp=sharing)
+[Windows - Download game](https://www.mediafire.com/file/slcgr3je5ubnlbx/Una_Al_recate_Una_aventura_Canina.zip/file)
+[Android - Download game](https://www.mediafire.com/file/nbrju6eoaof7qrd/AlRescate_UnaAventuraCanina.apk/file)
+
 
 #### Step-by-step instructions
 1. Click the Google Drive link.
