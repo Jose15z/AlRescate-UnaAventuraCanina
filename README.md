@@ -121,7 +121,7 @@ In this repository you will find:
 The game can be downloaded through the following Google Drive link:
 
 **Download link:**  
-[Google Drive - Download game](https://drive.google.com/drive/folders/1_OmuSkJAVXcxN1C-1_z-NLXfmiG5yce?usp=drive_link)
+[Google Drive - Download game](https://drive.google.com/drive/folders/1_OmuSkJJAVXcxN1C-1_z-NLXfmiG5yce?usp=sharing)
 
 #### Step-by-step instructions
 1. Click the Google Drive link.
